@@ -1,6 +1,10 @@
 # Chrome Control Wiki
 
-Welcome to the Chrome Control documentation wiki\! This wiki contains comprehensive information about using, configuring, and extending the Chrome Control library.
+<div align="center">
+  <img src="https://github.com/CodingButterBot/chrome-control/raw/main/docs/images/chrome-control-logo.png" alt="Chrome Control Logo" width="150">
+</div>
+
+Welcome to the Chrome Control documentation wiki! This wiki contains comprehensive information about using, configuring, and extending the Chrome Control library.
 
 ## Overview
 
