@@ -1,6 +1,6 @@
 # Chrome Control Wiki
 
-Welcome to the Chrome Control documentation wiki! This wiki contains comprehensive information about using, configuring, and extending the Chrome Control library.
+Welcome to the Chrome Control documentation wiki\! This wiki contains comprehensive information about using, configuring, and extending the Chrome Control library.
 
 ## Overview
 
